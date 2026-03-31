@@ -85,8 +85,7 @@ The workflow of this project includes:
 
 
 
-Author
-
-Yen-Chia Chiu
-Bachelor ’s Student in Oceanography with Micro-Program of Data Science
-National Sun Yat-sen University
+## Author
+- Yen-Chia Chiu
+- Bachelor ’s Student in Oceanography with Micro-Program of Data Science
+- National Sun Yat-sen University
